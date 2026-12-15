@@ -1,0 +1,21 @@
+# Environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Data: download from UCI (see README). The 100K CSV is ~102 MB, over GitHub's 100 MB file limit.
+data/
+
+# Exports made for course submission
+*.html
+
+# Course submission files and drafts (not part of the public repo)
+*.zip
+*.docx
+*.pdf
+~$*
+*.bak.md
+Arriaga_Presentation_Script.md
+# Milestone notebooks, superseded by Arriaga_Final_Project.ipynb
+01_eda_preprocessing.ipynb
+02_baseline_model.ipynb
